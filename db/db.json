@@ -1,0 +1,155 @@
+{
+  "comments": [
+    {
+      "for this install npm install json-server --save-dev": "we have to move to the db folder and then type this",
+      "and then type -->": " npx json-server --watch db.json --port 3000",
+      "id": "ce2d"
+    }
+  ],
+  "posts": [
+    {
+      "id": "101",
+      "user": {
+        "id": 1,
+        "username": "john_doe",
+        "profile_pic": "/image1.jpg"
+      },
+      "image": "/image1.jpg",
+      "caption": "Beautiful sunset 🌅 #Nature",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! 📸"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "102",
+      "user": {
+        "id": 2,
+        "username": "emma_green",
+        "profile_pic": "/image2.jpg"
+      },
+      "image": "/image2.jpg",
+      "caption": "Hiking adventures 🏔 #Explore",
+      "likes": 98,
+      "comments": [
+        {
+          "user": "chris_p",
+          "comment": "That looks so refreshing!"
+        },
+        {
+          "user": "sara_l",
+          "comment": "I want to go there 😍"
+        }
+      ],
+      "timestamp": "2025-03-05T09:45:00Z"
+    },
+    {
+      "id": "103",
+      "user": {
+        "id": 3,
+        "username": "travel_buddy",
+        "profile_pic": "/image3.jpg"
+      },
+      "image": "/image3.jpg",
+      "caption": "Beach vibes 🏖🌊 #Vacation",
+      "likes": 210,
+      "comments": [
+        {
+          "user": "leo_k",
+          "comment": "Perfect place to relax!"
+        },
+        {
+          "user": "mia_t",
+          "comment": "Love the ocean 💙"
+        }
+      ],
+      "timestamp": "2025-04-10T17:20:00Z"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "john_doejj",
+    "profile_pic": "/s1.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "profile_pic": "/image1.jpg"
+    },
+    {
+      "id": "2",
+      "username": "emma_green",
+      "profile_pic": "/image2.jpg"
+    },
+    {
+      "id": "3",
+      "username": "travel_buddy",
+      "profile_pic": "/image3.jpg"
+    },
+    {
+      "id": "4",
+      "username": "buddy",
+      "profile_pic": "/image3.jpg"
+    },
+    {
+      "id": "5",
+      "username": "emma",
+      "profile_pic": "/image2.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "/image1.jpg"
+      },
+      "image": "/s1.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "emma_green",
+        "profile_pic": "/image2.jpg"
+      },
+      "image": "/s2.jpg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "travel_buddy",
+        "profile_pic": "/image3.jpg"
+      },
+      "image": "/s3.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "103",
+      "username": "travel_buddy",
+      "profile_pic": "/image3.jpg"
+    },
+    {
+      "id": "102",
+      "username": "emma_green",
+      "profile_pic": "/image2.jpg"
+    },
+    {
+      "id": "101",
+      "username": "john_doe",
+      "profile_pic": "/image1.jpg"
+    }
+  ]
+}
