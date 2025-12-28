@@ -2,7 +2,7 @@
 
 import React from 'react'
 import SideBar from './SideBar'
-import Feed from './feed'
+import Feed from './Feed'
 import Suggestion from './Suggestion'
 
 function App() {
